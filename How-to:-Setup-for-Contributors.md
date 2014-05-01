@@ -27,11 +27,11 @@ For convenience, we are using github pages to publish the generated HTML.
 Due to a translation workflow issue, we have a separate repository.  
 The repository used is https://github.com/opencompany/opencompany.github.io
 
-# Translation and Travis-ci
+# workflow and Travis-ci
 To provide the website in multiple languages, we use a [jekyll plugin](https://github.com/screeninteraction/jekyll-multiple-languages-plugin).  
 This plugin is not supported by github-pages and will likely be supported in the future.  
 To workaround the problem, we use travis-ci to take the main repo, generate the content with the multiple language plug-in working and push that content to the repository with github-pages enabled.  
-This setup is inspired by Hari Menon and described in his [blog](http://www.harimenon.com/blog/2013/01/27/auto-deploying-to-my-octopress-blog)
+This setup is inspired by Hari Menon and described in his [blog](http://www.harimenon.com/blog/2013/01/27/auto-deploying-to-my-octopress-blog)  
 The discussion can be found here https://github.com/opencompany/www.opencompany.org/issues/94
 
 
