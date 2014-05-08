@@ -3,7 +3,7 @@ This documentation aim to help people with commit access to both source and gene
 
 # Prerequisite
 You need a platform [supported by jekyll](http://jekyllrb.com/docs/installation/)  
-```$ gem install jekyll```
+```$ gem install jekyll rdiscount```
   
 Clone the repository  
 ```$ git clone https://github.com/opencompany/www.opencompany.org```   
