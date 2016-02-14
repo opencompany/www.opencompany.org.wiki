@@ -1,5 +1,7 @@
 Copy and pasted log of the Feb 14th 2016 meeting via Gitter. It was initially to be on Google Hangouts, but technical issues pushed @Waldir & @tenkabuto to use Gitter. Some unnecessary parts will be removed; for the full log, see <https://gitter.im/opencompany/general/archives/2016/02/14> until `14:21`.
 
+The meeting involved discussions of the points from the [Nov 2015 meeting's issue](https://github.com/opencompany/www.opencompany.org/issues/168). Notes were taken in Google Docs, and those notes were added to [the meeting's issue](https://github.com/opencompany/www.opencompany.org/issues/170).
+
 ```
 tenkabuto 09:28
 I made an Issue for today's meeting: opencompany/www.opencompany.org#170
